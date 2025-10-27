@@ -17,7 +17,8 @@
             <label class="form-label">Email :</label>
             <input type="email" name="email" class="form-control" required>
         </div>
-        <button type="submit" name="ajouter" class="btn btn-success">Ajouter</button>
+        <button type="submit" name="ajouter" class="btn btn-primary">➕ Ajouter l’utilisateur</button>
+
     </form>
 
 <?php
